@@ -1,3 +1,6 @@
 backend/chroma_db/
 backend/logs/*.log
 backend/utils/__pycache__/
+backend/.env
+frontend/dist/
+frontend/node_modules/

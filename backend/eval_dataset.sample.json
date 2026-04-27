@@ -1,0 +1,18 @@
+[
+  {
+    "question": "My order arrived damaged. Can I get a replacement?",
+    "ground_truth": "Customers should report damaged products with evidence and are eligible for a replacement or resolution according to the damaged product policy.",
+    "mode": "friendly"
+  },
+  {
+    "question": "I was charged twice for the same order. What should I do?",
+    "ground_truth": "Duplicate payments should be reviewed by support, and the customer should be guided through the duplicate payment policy and refund or escalation process.",
+    "mode": "strict"
+  },
+  {
+    "question": "Can I change my delivery address after placing the order?",
+    "ground_truth": "Address changes depend on order status, and the customer should be informed whether a modification is still possible under the address change policy.",
+    "mode": "strict"
+  }
+]
+
