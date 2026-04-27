@@ -1,3 +1,0 @@
-backend/chroma_db/
-backend/logs/*.log
-backend/utils/__pycache__/
